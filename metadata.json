@@ -1,0 +1,6 @@
+{
+  "name": "The Emerald Boulevard",
+  "description": "Landing page căn hộ cao cấp The Emerald Boulevard mặt tiền Đại lộ Bình Dương - Sống chất tinh hoa, Vượt xa giá trị",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
